@@ -1,0 +1,159 @@
+<resources>
+    <string name="app_name">गैलरी</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_photos">फ़ोटो</string>
+    <string name="nav_albums">एल्बम</string>
+    <string name="nav_search">खोजें</string>
+
+    <!-- Top bar & actions -->
+    <string name="title_gallery">गैलरी</string>
+    <string name="title_albums">एल्बम</string>
+    <string name="title_search">खोजें</string>
+    <string name="title_trash">बिन</string>
+    <string name="title_favorites">पसंदीदा</string>
+    <string name="title_videos">वीडियो</string>
+    <string name="title_recents">हाल ही के</string>
+    <string name="title_edited">संपादित</string>
+
+    <string name="action_add_media">फ़ोटो या वीडियो जोड़ें</string>
+    <string name="action_take_photo">कैमरा खोलें</string>
+    <string name="action_select">चयन करें</string>
+    <string name="action_select_all">सभी चुनें</string>
+    <string name="action_deselect_all">चयन हटाएं</string>
+    <string name="action_sort">क्रमबद्ध करें</string>
+    <string name="action_grid_size">ग्रिड आकार</string>
+    <string name="action_grid_3">3 कॉलम</string>
+    <string name="action_grid_4">4 कॉलम</string>
+    <string name="action_share">शेयर करें</string>
+    <string name="action_favorite">पसंदीदा</string>
+    <string name="action_edit">संपादित करें</string>
+    <string name="action_move">एल्बम में ले जाएं</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_restore">पुनर्स्थापित करें</string>
+    <string name="action_delete_permanently">स्थायी रूप से हटाएं</string>
+    <string name="action_empty_trash">बिन खाली करें</string>
+    <string name="action_info">विवरण</string>
+    <string name="action_rename">नाम बदलें</string>
+    <string name="action_new_album">नया एल्बम</string>
+    <string name="action_create">बनाएं</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_undo">पूर्ववत करें</string>
+    <string name="action_back">वापस</string>
+    <string name="action_close">बंद करें</string>
+    <string name="action_more">अधिक विकल्प</string>
+    <string name="action_open_trash">बिन खोलें</string>
+    <string name="action_delete_album">एल्बम हटाएं</string>
+    <string name="action_reset">रीसेट करें</string>
+    <string name="action_play_video">वीडियो चलाएं</string>
+    <string name="action_import_device">फ़ोन से जोड़ें</string>
+    <string name="action_save_copy">कॉपी सहेजें</string>
+
+    <!-- Sort options -->
+    <string name="sort_newest">नवीनतम पहले</string>
+    <string name="sort_oldest">पुराने पहले</string>
+    <string name="sort_name">नाम के अनुसार</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">फ़ोटो, वीडियो या एल्बम खोजें</string>
+    <string name="filter_all">सभी</string>
+    <string name="filter_photos">फ़ोटो</string>
+    <string name="filter_videos">वीडियो</string>
+    <string name="filter_favorites">पसंदीदा</string>
+    <string name="filter_edited">संपादित</string>
+    <string name="search_categories">श्रेणियाँ</string>
+    <string name="search_results">खोज परिणाम</string>
+    <string name="search_no_results">कोई परिणाम नहीं मिला</string>
+    <string name="search_no_results_hint">दूसरा शब्द खोजें या फ़िल्टर बदलें।</string>
+
+    <!-- Date headers -->
+    <string name="date_today">आज</string>
+    <string name="date_yesterday">कल</string>
+    <string name="date_this_week">इस सप्ताह</string>
+
+    <!-- Albums -->
+    <string name="albums_quick_access">संग्रह</string>
+    <string name="albums_my_albums">मेरे एल्बम</string>
+    <string name="album_camera">कैमरा</string>
+    <string name="album_travel">यात्रा</string>
+    <string name="album_city">शहर</string>
+    <string name="album_lifestyle">लाइफ़स्टाइल</string>
+    <string name="album_downloads">डाउनलोड</string>
+    <string name="album_name_hint">एल्बम का नाम</string>
+    <string name="new_album_title">नया एल्बम बनाएं</string>
+    <string name="move_to_album_title">एल्बम में ले जाएं</string>
+    <string name="rename_album_title">एल्बम का नाम बदलें</string>
+    <string name="rename_media_title">फ़ाइल का नाम बदलें</string>
+    <string name="media_name_hint">फ़ाइल का नाम</string>
+    <string name="delete_album_message">इस एल्बम की फ़ोटो \"कैमरा\" एल्बम में सुरक्षित रखी जाएंगी।</string>
+
+    <!-- Selection & counts -->
+    <string name="selected_count">%1$d चयनित</string>
+    <string name="item_count">%1$d आइटम</string>
+
+    <!-- Empty states -->
+    <string name="empty_photos_title">कोई फ़ोटो या वीडियो नहीं</string>
+    <string name="empty_photos_subtitle">अपनी डिवाइस से फ़ोटो और वीडियो जोड़ने के लिए + बटन दबाएं।</string>
+    <string name="empty_album_title">यह एल्बम खाली है</string>
+    <string name="empty_album_subtitle">इस एल्बम में जोड़ने के लिए + दबाएं या किसी फ़ोटो को यहाँ ले जाएं।</string>
+    <string name="empty_trash_title">बिन खाली है</string>
+    <string name="empty_trash_subtitle">हटाई गई फ़ोटो और वीडियो 30 दिनों तक यहाँ सुरक्षित रहती हैं।</string>
+    <string name="trash_notice">यहाँ मौजूद आइटम 30 दिनों के बाद स्थायी रूप से हटा दिए जाएंगे।</string>
+
+    <!-- Dialogs & snackbars -->
+    <string name="confirm_delete_permanent_title">स्थायी रूप से हटाएं?</string>
+    <string name="confirm_delete_permanent_message">यह आइटम स्थायी रूप से हटा दिया जाएगा और इसे वापस नहीं लाया जा सकेगा।</string>
+    <string name="confirm_empty_trash_title">बिन खाली करें?</string>
+    <string name="confirm_empty_trash_message">बिन के सभी %1$d आइटम स्थायी रूप से हटा दिए जाएंगे।</string>
+    <string name="moved_to_trash">बिन में ले जाया गया</string>
+    <string name="moved_items_to_trash">%1$d आइटम बिन में ले जाए गए</string>
+    <string name="restored_from_trash">आइटम पुनर्स्थापित किया गया</string>
+    <string name="moved_to_album">\"%1$s\" में ले जाया गया</string>
+    <string name="album_created">\"%1$s\" एल्बम बनाया गया</string>
+    <string name="added_to_gallery">%1$d नए आइटम जोड़े गए</string>
+    <string name="photo_saved">संपादित फ़ोटो सहेजी गई</string>
+    <string name="save_failed">फ़ोटो सहेजने में समस्या आई</string>
+    <string name="share_failed">शेयर करने में समस्या आई</string>
+    <string name="camera_unavailable">कैमरा उपलब्ध नहीं है</string>
+    <string name="added_to_favorites">पसंदीदा में जोड़ा गया</string>
+    <string name="removed_from_favorites">पसंदीदा से हटाया गया</string>
+
+    <!-- Details bottom sheet -->
+    <string name="details_title">विवरण</string>
+    <string name="details_date">दिनांक और समय</string>
+    <string name="details_name">फ़ाइल नाम</string>
+    <string name="details_album">एल्बम</string>
+    <string name="details_resolution">रिज़ॉल्यूशन</string>
+    <string name="details_size">आकार</string>
+    <string name="details_type">प्रकार</string>
+    <string name="type_photo">फ़ोटो</string>
+    <string name="type_video">वीडियो</string>
+
+    <!-- Editor -->
+    <string name="editor_tab_filters">फ़िल्टर</string>
+    <string name="editor_tab_adjust">समायोजित करें</string>
+    <string name="editor_tab_transform">क्रॉप / घुमाएं</string>
+    <string name="editor_brightness">चमक</string>
+    <string name="editor_contrast">कंट्रास्ट</string>
+    <string name="editor_saturation">संतृप्ति</string>
+    <string name="editor_rotate_left">बाएँ घुमाएं</string>
+    <string name="editor_rotate_right">दाएँ घुमाएं</string>
+    <string name="editor_flip">पलटें</string>
+    <string name="editor_aspect_free">मूल</string>
+    <string name="filter_original">मूल</string>
+    <string name="filter_vivid">विविड</string>
+    <string name="filter_warm">वॉर्म</string>
+    <string name="filter_cool">कूल</string>
+    <string name="filter_bw">ब्लैक एंड व्हाइट</string>
+    <string name="filter_sepia">सीपिया</string>
+    <string name="filter_vintage">विंटेज</string>
+    <string name="filter_drama">ड्रामा</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_photo_thumbnail">फ़ोटो थंबनेल</string>
+    <string name="cd_video_badge">वीडियो</string>
+    <string name="cd_favorite_badge">पसंदीदा फ़ोटो</string>
+    <string name="cd_selected">चयनित</string>
+    <string name="cd_not_selected">चयनित नहीं</string>
+</resources>

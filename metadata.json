@@ -1,0 +1,6 @@
+{
+  "name": "गैलरी",
+  "description": "डिफ़ॉल्ट फ़ोन जैसी फ़ोटो और वीडियो गैलरी ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
